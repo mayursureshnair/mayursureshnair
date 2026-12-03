@@ -30,7 +30,7 @@ I am currently building my core engineering foundation through intensive hands�
 
 - 🐍 **Languages**: Python, Bash shell scripting and SQL  
 - ☁️ **Cloud Platforms**: AWS (primary focus), Microsoft Azure and Google Cloud Platform  
-- 🐧 **Systems & DevOps**: Linux, Git, GitHub, Github Actions Ansible, Docker, Ansible, Prometheus and Grafana
+- 🐧 **Systems & DevOps**: Linux, Git, GitHub, Jenkins, Ansible, Docker, Ansible, Prometheus and Grafana
 - 🤖 **AI & Developer Tools**: Google Antigravity, Google ADK, VS Code and Github Copilot
 
 ---
