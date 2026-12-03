@@ -23,7 +23,7 @@ I am currently building my core engineering foundation through intensive hands�
 ## 🛠️ Tech Stack & Ecosystem
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,bash,postgres,linux,git,github,vscode,aws,gcp,azure,docker, jenkins,kubernetes,ansible,prometheus,grafana&perline=8" width="90%" alt="Skill Icons" />
+  <img src="https://skillicons.dev/icons?i=py,bash,postgres,linux,git,github,vscode,aws,gcp,azure,docker,jenkins,kubernetes,ansible,prometheus,grafana&perline=8" width="90%" alt="Skill Icons" />
 </div>
 
 <br />
